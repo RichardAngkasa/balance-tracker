@@ -1,0 +1,1 @@
+This project is a technical exercise in building a Personal Finance & Data Management utility using Python
